@@ -1,0 +1,245 @@
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Barlow", sans-serif;
+  font-size: 18px;
+  overflow-x: hidden;
+}
+body::after{
+    content: "";
+    background-color: #eef3f6;
+    border-bottom-left-radius: 30px;
+    width: 52%;
+    height: 60%;
+    display: block;
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: -1;
+}
+
+header a {
+  text-decoration: none;
+}
+
+header {
+width: 80%;
+margin: 2.5rem auto;
+  background-color: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center
+}
+
+
+
+ul {
+  list-style: none;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+ul a {
+  color: black;
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 1.7rem;
+  
+}
+
+ul li {
+  padding: 5px;
+  margin-left: 10px;
+}
+
+ul li:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+
+#login {
+  color: hsl(230, 29%, 20%);
+  opacity: 0.4;
+}
+
+#hamburger-icon {
+  margin: auto 0;
+  display: none;
+  cursor: pointer;
+}
+
+#hamburger-icon div {
+  width: 35px;
+  height: 3px;
+  background-color: rgb(0, 0, 0);
+  margin: 6px 0;
+  transition: 0.4s;
+}
+
+.open .bar1 {
+  -webkit-transform: rotate(-45deg) translate(-6px, 6px);
+  transform: rotate(-45deg) translate(-6px, 6px);
+}
+
+.open .bar2 {
+  opacity: 0;
+}
+
+.open .bar3 {
+  -webkit-transform: rotate(45deg) translate(-6px, -8px);
+  transform: rotate(45deg) translate(-6px, -8px);
+}
+
+.open .mobile-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.mobile-menu {
+    background-color: white;
+  display: none;
+    position: absolute;
+    top: 6rem;
+    left: 10%;
+  width: 80%;
+  height: 40%;
+  padding-top: 2rem;
+  border-radius: 5px;
+  z-index: 1;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+hr{
+    width: 80%;
+    border: 1px solid hsl(230, 29%, 20%);
+    opacity: 0.4;
+    margin: 1.5rem 0;
+}
+.text {
+    margin: 4rem 0;
+}
+h1{
+    color: hsl(230, 29%, 20%);
+    text-transform: uppercase;
+    font-weight: 300;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 1.5rem;
+    letter-spacing: .3rem;
+    margin: 1rem 0;
+}
+h1 span {
+    color: hsl(0, 0%, 100%);
+    font-weight: 400;
+    background-color: hsl(230, 29%, 20%);
+    padding: .2rem 1rem;
+    border-radius: 25px;
+    margin-right: 1rem;
+    letter-spacing: normal;
+}
+
+main {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  overflow-x: hidden;
+}
+main img {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  right: -10%;
+}
+.text {
+    margin: 4rem auto;
+    width: 80%;
+    text-align: left;
+}
+h2{
+    color: hsl(230, 29%, 20%);
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 3rem;
+    margin: 1rem 0;
+}
+button{
+    background-color: hsl(0, 100%, 68%);
+    color: white;
+    border: none;
+    padding: .7rem 1.7rem;
+    font-size: 1rem;
+    font-family: "Barlow", sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 2rem 0;
+}
+.inline{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+}
+.inline p {
+    text-transform: uppercase;
+    font-size: 1rem;
+    opacity: 0.4;
+    letter-spacing: .1rem;
+}
+
+@media only screen and (max-width: 600px) {
+  header nav {
+    display: none;
+  }
+
+  #hamburger-icon {
+    display: block;
+  }
+}
+
+@media screen and (min-width: 768px) {
+    #login {
+padding-left: 3rem;
+  color: hsl(230, 29%, 20%);
+  opacity: 0.4;
+}
+body::after{
+    height: 40%;
+}
+ul a {
+  font-size: 1.5rem;
+}
+main{
+    display: flex;
+    flex-direction: row-reverse;
+    width: 80%;
+    overflow: visible;
+    justify-content: center;
+}
+main img {
+    width: 100%;
+    right: -20%;
+    overflow: hidden;
+}
+.text {
+    width: 50%;
+}
+a:hover {
+    text-decoration: underline;
+}
+button:hover{
+    opacity: 0.8;
+}
+}
